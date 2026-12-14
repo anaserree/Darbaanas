@@ -1,0 +1,5 @@
+{
+  "servers": [
+    { "host": "YOUR_SERVER_IP", "port": "7777" }
+  ]
+}
