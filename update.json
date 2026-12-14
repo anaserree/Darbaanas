@@ -1,0 +1,9 @@
+{
+  "app_server_status": true,
+  "app_beta_status": false,
+  "game_version": "1.0",
+  "game_url": "https://github.com/anaserree/Darbaanas/releases/download/v1.0/app.apk",
+  "samp_list_url": "https://cdn.jsdelivr.net/gh/anaserree/Darbaanas@main/samp_list.json",
+  "full_list_url": "https://cdn.jsdelivr.net/gh/anaserree/Darbaanas@main/full_list.json",
+  "lite_list_url": "https://cdn.jsdelivr.net/gh/anaserree/Darbaanas@main/lite_list.json"
+}
